@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "salary_experience_regression"
+description = "A simple linear regression problem"
+version = "0.1.0"
+dependencies = [
+  "pandas",
+  "numpy",
+  "matplotlib",
+  "seaborn",
+  "pyyaml",
+  "joblib",
+  "scikit-learn"
+]
+requires-python = ">=3.8"
+authors = [
+  {name = "Santan Dave"},
+]
+readme = "README.md"
+[tool.setuptools]
+package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
