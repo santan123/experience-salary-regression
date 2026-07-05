@@ -1,7 +1,7 @@
-# Pr
+# Project
+Name: Experience Salary Regression
 
 ## Overview
-
 This project builds a regression model to predict salary in thousand based on experience in months, using scikit-learn.
 
 ## Dataset
